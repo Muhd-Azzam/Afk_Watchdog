@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "afk_watchdog",
+  "version": "${version}",
+  "name": "Afk WatchDog",
+  "description": "Monitors and logs nearby players and inventory tampering while you are AFK at mob farms. Compatible with cracked/offline servers.",
+  "authors": [
+    "Azzam"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Muhd-Azzam",
+    "sources": "https://github.com/Muhd-Azzam/Afk_Watchdog"
+  },
+  "license": "MIT",
+  "icon": "assets/afk_watchdog/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.azzam.watchdog.AfkWatchdogClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,21 @@
+# gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# eclipse
+*.launch
+
+# idea
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# fabric
+run/
+
+# macos
+*.DS_Store
